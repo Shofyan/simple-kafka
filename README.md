@@ -32,7 +32,7 @@ kafka-pubsub/
 
 ## Prerequisites
 
-- Go 1.22 or later
+- Go 1.25 or later
 - Docker and Docker Compose
 - Or locally: Apache Kafka and Zookeeper running
 
